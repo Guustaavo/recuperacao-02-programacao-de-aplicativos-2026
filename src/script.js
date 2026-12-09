@@ -50,7 +50,7 @@ function listarVisitas() {
                 <span class="area">${visita.area}</span>
                 <h3>${visita.empresa}</h3>
                 <p class="detalhes">${visita.cidade} - ${visita.data} às ${visita.horario}</p>
-                <p class="detalhes">${visita.vagas} - ${visita.turma}</p>
+                <p class="detalhes">${visita.vagas} Vagas - Turma ${visita.turma}</p>
                 <p class="detalhes">Professor: ${visita.responsavel}</p>
                 <p>${visita.observacoes ? visita.observacoes : "-"}</p>
                 <button onclick="excluirVisita(${visita.id})" id="bt-excluir">Excluir</button>
