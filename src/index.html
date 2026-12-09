@@ -22,15 +22,15 @@
             <form id="form-visita">
                 <div class="campos">
                     <label class="campo-inteiro">Empresa
-                        <input name="empresa" type="text" placeholder="Ex.: Cerâmica Vale Azul" required>
+                        <input id="empresa" name="empresa" type="text" placeholder="Ex.: Cerâmica Vale Azul" required>
                     </label>
 
                     <label>Cidade
-                        <input name="cidade" type="text" placeholder="Ex.: Tijucas" required>
+                        <input id="cidade" name="cidade" type="text" placeholder="Ex.: Tijucas" required>
                     </label>
 
                     <label>Área
-                        <select name="area" required>
+                        <select id="area" name="area" required>
                             <option value="">Selecione</option>
                             <option>Automação</option>
                             <option>Logística</option>
@@ -39,32 +39,32 @@
                     </label>
 
                     <label>Turma
-                        <input name="turma" type="text" placeholder="Ex.: DS 2026" required>
+                        <input id="turma" name="turma" type="text" placeholder="Ex.: DS 2026" required>
                     </label>
 
                     <label>Professor responsável
-                        <input name="responsavel" type="text" placeholder="Ex.: Ana Ribeiro" required>
+                        <input id="responsavel" name="responsavel" type="text" placeholder="Ex.: Ana Ribeiro" required>
                     </label>
 
                     <label>Data da visita
-                        <input name="data" type="date" required>
+                        <input id="data" name="data" type="date" required>
                     </label>
 
                     <label>Horário de saída
-                        <input name="horario" type="time" required>
+                        <input id="horario" name="horario" type="time" required>
                     </label>
 
                     <label class="campo-inteiro">Número de vagas
-                        <input name="vagas" type="number" min="1" step="1" placeholder="Ex.: 20" required>
+                        <input id="vagas" name="vagas" type="number" min="1" step="1" placeholder="Ex.: 20" required>
                     </label>
 
                     <label class="campo-inteiro">Observações (opcional)
-                        <textarea name="observacoes" rows="3" placeholder="Ex.: Levar documento com foto"></textarea>
+                        <textarea id="observacoes" name="observacoes" rows="3" placeholder="Ex.: Levar documento com foto"></textarea>
                     </label>
                 </div>
 
                 <div class="acoes-formulario">
-                    <button id="botao-salvar" type="button">Cadastrar visita</button>
+                    <button onclick="cadastrarVisita()" id="botao-salvar" type="button">Cadastrar visita</button>
                 </div>
                 <p id="mensagem" role="status"></p>
             </form>

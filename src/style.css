@@ -1,11 +1,16 @@
 :root {
     font: 16px/1.5 system-ui, sans-serif;
-    color: #192c37;
+    color: #371919;
     background: #edf4f6;
 }
 
-* { box-sizing: border-box; }
-body { margin: 0; }
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
 
 .largura {
     width: min(70rem, 100% - 2rem);
@@ -14,13 +19,13 @@ body { margin: 0; }
 
 .cabecalho {
     padding: 2rem 0 3rem;
-    background: #103845;
+    background: #451010;
     color: #fff;
 }
 
 .instituicao {
     margin: 0 0 .4rem;
-    color: #8bdbcf;
+    color: #db8b8b;
     font-weight: 750;
     letter-spacing: .15em;
 }
@@ -40,11 +45,30 @@ main {
     padding: 1.5rem 0 2rem;
 }
 
-h2 { margin: 0 0 1rem; font-size: 1.35rem; }
+h2 {
+    margin: 0 0 1rem;
+    font-size: 1.35rem;
+}
+
+button {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.7rem 1rem;
+  background: #ae3636;
+  color: #fff;
+  border: 0;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+button:hover {
+    background: #cf6a6a;
+}
 
 .painel {
     padding: 1.4rem;
-    border: 1px solid #cadce0;
+    border: 1px solid #e0caca;
     border-radius: 1rem;
     background: #fff;
 }
@@ -55,7 +79,9 @@ h2 { margin: 0 0 1rem; font-size: 1.35rem; }
     gap: .85rem;
 }
 
-.campo-inteiro { grid-column: 1 / -1; }
+.campo-inteiro {
+    grid-column: 1 / -1;
+}
 
 .campos label {
     display: block;
@@ -72,14 +98,16 @@ h2 { margin: 0 0 1rem; font-size: 1.35rem; }
     min-height: 2.65rem;
     margin-top: .3rem;
     padding: .5rem .65rem;
-    border: 1px solid #90aab3;
+    border: 1px solid #b39090;
     border-radius: .5rem;
-    background: #f8fbfc;
+    background: #fcf8f8;
     color: inherit;
     font: inherit;
 }
 
-.campos textarea { resize: vertical; }
+.campos textarea {
+    resize: vertical;
+}
 
 .acoes-formulario {
     display: flex;
@@ -93,20 +121,61 @@ h2 { margin: 0 0 1rem; font-size: 1.35rem; }
     padding: .65rem .9rem;
     border: 0;
     border-radius: .5rem;
-    background: #0c625e;
+    background: #620c0c;
     color: #fff;
     font: inherit;
     font-weight: 700;
     cursor: pointer;
 }
 
-#mensagem { margin: .75rem 0 0; }
-#mensagem:empty { margin: 0; }
+.acoes-formulario button:hover {
+        background: #620c0ca2;
+}
+
+#mensagem {
+    margin: .75rem 0 0;
+}
+
+#mensagem:empty {
+    margin: 0;
+}
+
+#lista-visitas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 0.85rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#lista-visitas li {
+  background-color: white;
+  border-radius: 20px;
+  border-top: solid 4px #ad2727;
+  padding: 13px;
+}
+
+.area {
+  color: #8d2525;
+  background-color: #ff888862;
+  border-radius: 16px;
+  padding: 6px;
+}
+
+.detalhes {
+  color: #7a7a7ad3;
+  font-size: .9rem;
+}
 
 @media (max-width: 740px) {
-    main { grid-template-columns: 1fr; }
+    main {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (max-width: 400px) {
-    .campos { grid-template-columns: 1fr; }
+    .campos {
+        grid-template-columns: 1fr;
+    }
 }
